@@ -1,0 +1,122 @@
+{
+  "settings": {
+    "deliveryFee": 6000,
+    "reservationTimes": [
+      "11:30",
+      "12:00",
+      "12:30",
+      "13:00",
+      "13:30",
+      "14:00",
+      "14:30",
+      "15:00",
+      "17:00",
+      "17:30",
+      "18:00",
+      "18:30",
+      "19:00"
+    ]
+  },
+  "items": [
+    {
+      "id": "paisa",
+      "name": "Bandeja paisa",
+      "description": "Fríjoles, arroz, carne molida, chicharrón, huevo, arepa y plátano.",
+      "price": 38500,
+      "category": "food",
+      "alcohol": false
+    },
+    {
+      "id": "ajiaco",
+      "name": "Ajiaco santafereño",
+      "description": "Pollo, tres papas, guascas, mazorca, alcaparras y crema.",
+      "price": 32500,
+      "category": "food",
+      "alcohol": false
+    },
+    {
+      "id": "sancocho",
+      "name": "Sancocho casero",
+      "description": "Sopa tradicional con carne, yuca, plátano y arroz.",
+      "price": 29000,
+      "category": "food",
+      "alcohol": false
+    },
+    {
+      "id": "arepa",
+      "name": "Arepa con queso",
+      "description": "Arepa dorada rellena de queso.",
+      "price": 9000,
+      "category": "food",
+      "alcohol": false
+    },
+    {
+      "id": "patacon",
+      "name": "Patacón con hogao",
+      "description": "Plátano verde crocante con hogao de la casa.",
+      "price": 12500,
+      "category": "food",
+      "alcohol": false
+    },
+    {
+      "id": "lulo",
+      "name": "Jugo de lulo",
+      "description": "Fruta natural en agua.",
+      "price": 9500,
+      "category": "drinks",
+      "alcohol": false
+    },
+    {
+      "id": "maracuya",
+      "name": "Jugo de maracuyá",
+      "description": "Refrescante y preparado al momento.",
+      "price": 9500,
+      "category": "drinks",
+      "alcohol": false
+    },
+    {
+      "id": "panela",
+      "name": "Aguapanela con limón",
+      "description": "Servida fría o caliente.",
+      "price": 6500,
+      "category": "drinks",
+      "alcohol": false
+    },
+    {
+      "id": "cerveza",
+      "name": "Cerveza nacional",
+      "description": "Botella de 330 ml.",
+      "price": 10000,
+      "category": "drinks",
+      "alcohol": true
+    },
+    {
+      "id": "refajo",
+      "name": "Refajo tradicional",
+      "description": "Jarra de cerveza y gaseosa.",
+      "price": 24000,
+      "category": "drinks",
+      "alcohol": true
+    }
+  ],
+  "gallery": [
+    {
+      "id": "seed-1",
+      "url": "assets/photo-1.webp",
+      "alt": "Bandeja paisa con fríjoles, arroz, huevo, carne y plátano",
+      "caption": "Bandeja paisa"
+    },
+    {
+      "id": "seed-2",
+      "url": "assets/photo-2.webp",
+      "alt": "Ajiaco colombiano con mazorca, pollo y aguacate",
+      "caption": "Ajiaco santafereño"
+    },
+    {
+      "id": "seed-3",
+      "url": "assets/photo-3.webp",
+      "alt": "Jugos de fruta fresca servidos en un restaurante",
+      "caption": "Jugos naturales"
+    }
+  ]
+}
